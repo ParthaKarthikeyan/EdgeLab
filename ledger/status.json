@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07 03:19",
+  "generated": "2026-12-08 03:27",
   "bankroll": 10000.0,
   "rolling_window": 21,
   "books": {
@@ -163,7 +163,7 @@
       "dd_budget_pct": 20.0,
       "rules_version": 1,
       "deployment_date": "2026-07-08",
-      "sessions": 134,
+      "sessions": 135,
       "pnl": -497.0,
       "rolling_avg": -0.57,
       "rolling_window_filled": 21,
@@ -186,7 +186,7 @@
           {
             "name": "evidence",
             "passed": true,
-            "detail": "134 sessions, 40 closed trades (need 10 sessions, or 7+ with 20+ trades)"
+            "detail": "135 sessions, 41 closed trades (need 10 sessions, or 7+ with 20+ trades)"
           },
           {
             "name": "positive_on_fills",
@@ -201,7 +201,7 @@
           {
             "name": "reconciliation",
             "passed": true,
-            "detail": "slippage $141.00 vs gross $1,860.00 (7.6%, cap 10%)"
+            "detail": "slippage $141.00 vs gross $1,892.00 (7.5%, cap 10%)"
           }
         ]
       },

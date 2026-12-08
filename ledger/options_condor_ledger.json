@@ -4,42 +4,10 @@
   "deployment_date": "2026-07-08",
   "bankroll": 10000.0,
   "cash": 10029.9970703125,
-  "positions": {
-    "QQQ 2026-12-04 654/686": {
-      "legs": [
-        {
-          "symbol": "QQQ261204P00654000",
-          "side": "short"
-        },
-        {
-          "symbol": "QQQ261204P00649000",
-          "side": "long"
-        },
-        {
-          "symbol": "QQQ261204C00686000",
-          "side": "short"
-        },
-        {
-          "symbol": "QQQ261204C00691000",
-          "side": "long"
-        }
-      ],
-      "strikes": {
-        "sp": 654.0,
-        "lp": 649.0,
-        "sc": 686.0,
-        "lc": 691.0
-      },
-      "contracts": 1,
-      "credit": 0.32,
-      "intended_credit": 0.32,
-      "expiry": "2026-12-04",
-      "entry_time": "2026-12-03 14:45"
-    }
-  },
+  "positions": {},
   "day_anchor": {
-    "date": "2026-12-04",
-    "equity": 9952.0
+    "date": "2026-12-07",
+    "equity": 10030.0
   },
   "history": [
     {
@@ -1381,7 +1349,17 @@
       "trades": 0,
       "open_positions": 1,
       "stopped": null
+    },
+    {
+      "date": "2026-12-07",
+      "book_start": 10030.0,
+      "book_end": 10030.0,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "trades": 1,
+      "open_positions": 0,
+      "stopped": null
     }
   ],
-  "last_run": "2026-12-04 16:56"
+  "last_run": "2026-12-07 22:27"
 }
