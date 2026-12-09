@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08 16:33",
+  "generated": "2026-12-09 02:29",
   "bankroll": 10000.0,
   "rolling_window": 21,
   "books": {
@@ -10,7 +10,7 @@
       "dd_budget_pct": 20.0,
       "rules_version": 2,
       "deployment_date": "2026-07-04",
-      "sessions": 158,
+      "sessions": 159,
       "pnl": 0.0,
       "rolling_avg": 0.0,
       "rolling_window_filled": 21,
@@ -33,7 +33,7 @@
           {
             "name": "evidence",
             "passed": true,
-            "detail": "158 sessions, 0 closed trades (need 10 sessions, or 7+ with 20+ trades)"
+            "detail": "159 sessions, 0 closed trades (need 10 sessions, or 7+ with 20+ trades)"
           },
           {
             "name": "positive_on_fills",
@@ -61,9 +61,9 @@
       "dd_budget_pct": 15.0,
       "rules_version": 1,
       "deployment_date": "2026-07-03",
-      "sessions": 159,
-      "pnl": 88.91,
-      "rolling_avg": 0.0,
+      "sessions": 160,
+      "pnl": 72.83,
+      "rolling_avg": -0.77,
       "rolling_window_filled": 21,
       "stage": "paper",
       "gate_a": {
@@ -84,17 +84,17 @@
           {
             "name": "evidence",
             "passed": true,
-            "detail": "159 sessions, 1 closed trades (need 10 sessions, or 7+ with 20+ trades)"
+            "detail": "160 sessions, 1 closed trades (need 10 sessions, or 7+ with 20+ trades)"
           },
           {
             "name": "positive_on_fills",
             "passed": true,
-            "detail": "total P&L +88.91 (filled prices)"
+            "detail": "total P&L +72.83 (filled prices)"
           },
           {
             "name": "drawdown_in_budget",
             "passed": true,
-            "detail": "max DD 0.0% vs budget 15%"
+            "detail": "max DD 0.2% vs budget 15%"
           },
           {
             "name": "reconciliation",
@@ -112,9 +112,9 @@
       "dd_budget_pct": 25.0,
       "rules_version": 1,
       "deployment_date": "2026-07-04",
-      "sessions": 158,
+      "sessions": 159,
       "pnl": -2134.71,
-      "rolling_avg": -31.55,
+      "rolling_avg": -35.92,
       "rolling_window_filled": 21,
       "stage": "paper",
       "gate_a": {
@@ -135,7 +135,7 @@
           {
             "name": "evidence",
             "passed": true,
-            "detail": "158 sessions, 4 closed trades (need 10 sessions, or 7+ with 20+ trades)"
+            "detail": "159 sessions, 4 closed trades (need 10 sessions, or 7+ with 20+ trades)"
           },
           {
             "name": "positive_on_fills",
