@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09 02:29",
+  "generated": "2026-12-09 16:24",
   "bankroll": 10000.0,
   "rolling_window": 21,
   "books": {
@@ -62,8 +62,8 @@
       "rules_version": 1,
       "deployment_date": "2026-07-03",
       "sessions": 160,
-      "pnl": 72.83,
-      "rolling_avg": -0.77,
+      "pnl": 59.04,
+      "rolling_avg": -1.42,
       "rolling_window_filled": 21,
       "stage": "paper",
       "gate_a": {
@@ -84,22 +84,22 @@
           {
             "name": "evidence",
             "passed": true,
-            "detail": "160 sessions, 1 closed trades (need 10 sessions, or 7+ with 20+ trades)"
+            "detail": "160 sessions, 2 closed trades (need 10 sessions, or 7+ with 20+ trades)"
           },
           {
             "name": "positive_on_fills",
             "passed": true,
-            "detail": "total P&L +72.83 (filled prices)"
+            "detail": "total P&L +59.04 (filled prices)"
           },
           {
             "name": "drawdown_in_budget",
             "passed": true,
-            "detail": "max DD 0.2% vs budget 15%"
+            "detail": "max DD 0.3% vs budget 15%"
           },
           {
             "name": "reconciliation",
             "passed": false,
-            "detail": "slippage $32.98 vs gross $88.91 (37.1%, cap 10%)"
+            "detail": "slippage $39.11 vs gross $118.79 (32.9%, cap 10%)"
           }
         ]
       },
@@ -113,8 +113,8 @@
       "rules_version": 1,
       "deployment_date": "2026-07-04",
       "sessions": 159,
-      "pnl": -2134.71,
-      "rolling_avg": -35.92,
+      "pnl": -1928.83,
+      "rolling_avg": -26.12,
       "rolling_window_filled": 21,
       "stage": "paper",
       "gate_a": {
@@ -140,7 +140,7 @@
           {
             "name": "positive_on_fills",
             "passed": false,
-            "detail": "total P&L -2,134.71 (filled prices)"
+            "detail": "total P&L -1,928.83 (filled prices)"
           },
           {
             "name": "drawdown_in_budget",

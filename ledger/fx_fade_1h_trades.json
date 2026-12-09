@@ -15,7 +15,22 @@
       "pnl": 88.91,
       "slippage": -32.98,
       "reason": "mean"
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "AUD/USD",
+      "side": "short",
+      "units": 38305,
+      "entry_time": "2026-12-09 01:00:00+00:00",
+      "exit_time": "2026-12-09 16:24",
+      "intended_entry": 0.6597,
+      "intended_exit": 0.6607,
+      "entry_price": 0.6593,
+      "exit_price": 0.6601,
+      "pnl": -29.88,
+      "slippage": -6.13,
+      "reason": "time"
     }
   ],
-  "last_run": "2026-12-09 02:29"
+  "last_run": "2026-12-09 16:24"
 }
