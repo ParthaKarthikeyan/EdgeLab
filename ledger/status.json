@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09 16:24",
+  "generated": "2026-12-10 04:59",
   "bankroll": 10000.0,
   "rolling_window": 21,
   "books": {
@@ -163,7 +163,7 @@
       "dd_budget_pct": 20.0,
       "rules_version": 1,
       "deployment_date": "2026-07-08",
-      "sessions": 136,
+      "sessions": 137,
       "pnl": -497.0,
       "rolling_avg": -0.57,
       "rolling_window_filled": 21,
@@ -186,7 +186,7 @@
           {
             "name": "evidence",
             "passed": true,
-            "detail": "136 sessions, 41 closed trades (need 10 sessions, or 7+ with 20+ trades)"
+            "detail": "137 sessions, 41 closed trades (need 10 sessions, or 7+ with 20+ trades)"
           },
           {
             "name": "positive_on_fills",
