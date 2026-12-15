@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15 11:19",
+  "generated": "2026-12-15 16:40",
   "bankroll": 10000.0,
   "rolling_window": 21,
   "books": {
@@ -10,7 +10,7 @@
       "dd_budget_pct": 20.0,
       "rules_version": 2,
       "deployment_date": "2026-07-04",
-      "sessions": 164,
+      "sessions": 165,
       "pnl": 0.0,
       "rolling_avg": 0.0,
       "rolling_window_filled": 21,
@@ -33,7 +33,7 @@
           {
             "name": "evidence",
             "passed": true,
-            "detail": "164 sessions, 0 closed trades (need 10 sessions, or 7+ with 20+ trades)"
+            "detail": "165 sessions, 0 closed trades (need 10 sessions, or 7+ with 20+ trades)"
           },
           {
             "name": "positive_on_fills",
@@ -61,7 +61,7 @@
       "dd_budget_pct": 15.0,
       "rules_version": 1,
       "deployment_date": "2026-07-03",
-      "sessions": 165,
+      "sessions": 166,
       "pnl": 59.04,
       "rolling_avg": -1.42,
       "rolling_window_filled": 21,
@@ -84,7 +84,7 @@
           {
             "name": "evidence",
             "passed": true,
-            "detail": "165 sessions, 2 closed trades (need 10 sessions, or 7+ with 20+ trades)"
+            "detail": "166 sessions, 2 closed trades (need 10 sessions, or 7+ with 20+ trades)"
           },
           {
             "name": "positive_on_fills",
@@ -112,9 +112,9 @@
       "dd_budget_pct": 25.0,
       "rules_version": 1,
       "deployment_date": "2026-07-04",
-      "sessions": 164,
+      "sessions": 165,
       "pnl": -2338.68,
-      "rolling_avg": -13.02,
+      "rolling_avg": -1.67,
       "rolling_window_filled": 21,
       "stage": "paper",
       "gate_a": {
@@ -135,7 +135,7 @@
           {
             "name": "evidence",
             "passed": true,
-            "detail": "164 sessions, 4 closed trades (need 10 sessions, or 7+ with 20+ trades)"
+            "detail": "165 sessions, 4 closed trades (need 10 sessions, or 7+ with 20+ trades)"
           },
           {
             "name": "positive_on_fills",
