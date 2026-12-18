@@ -1726,14 +1726,14 @@
     {
       "date": "2026-12-18",
       "book_start": 8816.3,
-      "book_end": 8816.3,
-      "pnl": 0.0,
-      "pnl_pct": 0.0,
+      "book_end": 8905.52,
+      "pnl": 89.22,
+      "pnl_pct": 1.01,
       "trades": 0,
       "open_positions": 6,
       "stopped": null
     }
   ],
-  "last_run": "2026-12-18 05:03",
+  "last_run": "2026-12-18 17:39",
   "last_rebalance": "2026-08-10"
 }
