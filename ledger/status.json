@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24 03:09",
+  "generated": "2026-12-24 18:39",
   "bankroll": 10000.0,
   "rolling_window": 21,
   "books": {
@@ -113,8 +113,8 @@
       "rules_version": 1,
       "deployment_date": "2026-07-04",
       "sessions": 174,
-      "pnl": -1666.26,
-      "rolling_avg": 17.23,
+      "pnl": -1612.89,
+      "rolling_avg": 19.77,
       "rolling_window_filled": 21,
       "stage": "paper",
       "gate_a": {
@@ -140,7 +140,7 @@
           {
             "name": "positive_on_fills",
             "passed": false,
-            "detail": "total P&L -1,666.26 (filled prices)"
+            "detail": "total P&L -1,612.89 (filled prices)"
           },
           {
             "name": "drawdown_in_budget",
